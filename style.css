@@ -1,0 +1,21 @@
+/* This file contains custom CSS rules that are not covered by Tailwind CSS.
+    You can add your own styles here.
+*/
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Simple animation for sections to fade in as the user scrolls down.
+    The 'is-visible' class is added by JavaScript when the section enters the viewport.
+*/
+.fade-in-section {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in-section.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rishabhadev Singh | Portfolio</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-900 text-slate-300">
+
+<!-- ===== Header & Navigation ===== -->
+<header class="bg-slate-900/70 backdrop-blur-lg sticky top-0 z-50">
+    <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+        <a href="#" class="text-2xl font-bold text-white">Rishabhadev Singh</a>
+        <div class="hidden md:flex space-x-6 items-center">
+            <a href="#about" class="hover:text-cyan-400 transition-colors duration-300">About</a>
+            <a href="#skills" class="hover:text-cyan-400 transition-colors duration-300">Skills</a>
+            <a href="#projects" class="hover:text-cyan-400 transition-colors duration-300">Projects</a>
+            <a href="#qualifications" class="hover:text-cyan-400 transition-colors duration-300">Qualifications</a>
+            <a href="#contact" class="bg-cyan-500 hover:bg-cyan-600 text-white font-semibold px-4 py-2 rounded-lg transition-colors duration-300">Contact</a>
+        </div>
+        <button id="mobile-menu-button" class="md:hidden text-white">
+            <i data-lucide="menu"></i>
+        </button>
+    </nav>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-slate-800">
+        <a href="#about" class="block py-2 px-6 text-center hover:bg-slate-700">About</a>
+        <a href="#skills" class="block py-2 px-6 text-center hover:bg-slate-700">Skills</a>
+        <a href="#projects" class="block py-2 px-6 text-center hover:bg-slate-700">Projects</a>
+        <a href="#qualifications" class="block py-2 px-6 text-center hover:bg-slate-700">Qualifications</a>
+        <a href="#contact" class="block py-2 px-6 text-center hover:bg-slate-700">Contact</a>
+    </div>
+</header>
+
+<main class="container mx-auto px-6">
+
+    <!-- ===== Hero Section ===== -->
+    <section id="home" class="min-h-[90vh] flex items-center py-20">
+        <div class="max-w-3xl">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight">
+                Rishabhadev Singh
+            </h1>
+            <h2 class="text-2xl md:text-3xl font-semibold text-cyan-400 mt-2">
+                Full-Stack Developer with a Passion for Cybersecurity
+            </h2>
+            <p class="mt-6 text-lg text-slate-400">
+                I build secure, scalable, and user-friendly web applications, leveraging modern technologies to solve real-world problems.
+            </p>
+            <div class="mt-8 flex flex-wrap gap-4 items-center">
+                <a href="#projects" class="bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-3 px-6 rounded-lg transition-transform duration-300 hover:scale-105">
+                    View My Projects
+                </a>
+                <!-- CV Download Button -->
+                <a href="./data/cv.pdf" download="cv.pdf" class="border border-cyan-500 text-cyan-400 font-bold py-3 px-6 rounded-lg transition-transform duration-300 hover:scale-105 hover:bg-cyan-500 hover:text-white">
+                    Download CV
+                </a>
+                <div class="flex space-x-4">
+                    <a href="https://www.linkedin.com/in/Rishabhadevsingh/" target="_blank" class="text-slate-400 hover:text-cyan-400 transition-colors duration-300">
+                        <i data-lucide="linkedin" class="w-7 h-7"></i>
+                    </a>
+                    <a href="https://github.com/Bhatirishabhdevsingh" target="_blank" class="text-slate-400 hover:text-cyan-400 transition-colors duration-300">
+                        <i data-lucide="github" class="w-7 h-7"></i>
+                    </a>
+                    <a href="mailto:rishabsingh7728@gmail.com" class="text-slate-400 hover:text-cyan-400 transition-colors duration-300">
+                        <i data-lucide="mail" class="w-7 h-7"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== About Me Section ===== -->
+    <section id="about" class="py-20 fade-in-section">
+        <h2 class="text-3xl font-bold text-center text-white mb-12">About Me</h2>
+        <div class="grid md:grid-cols-5 gap-10 items-center">
+            <div class="md:col-span-2">
+                <img src="./data/rishab.png" class="rounded-lg shadow-lg w-full">
+            </div>
+            <div class="md:col-span-3 text-slate-400 space-y-4">
+                <p>Hello! I'm Rishabhadev, a Master of Computer Applications student at Lovely Professional University with a deep-seated passion for technology and cybersecurity. My journey started with a fascination for C++ and Java, which grew into building full-stack applications.</p>
+                <p>Today, my focus is on the intersection of development and security. I enjoy creating robust applications and ensuring they are secure from threats. From developing an AI-powered interview tool to engineering a phishing detection system, I am driven by the challenge of creating secure and intelligent digital experiences.</p>
+                <p>When I'm not coding, you can find me strategizing my next move in a game of chess or collaborating with my team to win a hackathon. I believe in continuous learning and am always looking for the next challenge to tackle.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Skills Section ===== -->
+    <section id="skills" class="py-20 fade-in-section">
+        <h2 class="text-3xl font-bold text-center text-white mb-12">My Technical Skills</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Languages -->
+            <div class="bg-slate-800 p-6 rounded-lg shadow-lg">
+                <h3 class="text-xl font-bold text-cyan-400 mb-4">Languages</h3>
+                <ul class="space-y-2 text-slate-400">
+                    <li>C, C++, Java</li>
+                    <li>JavaScript, Python</li>
+                </ul>
+            </div>
+            <!-- Frameworks & Frontend -->
+            <div class="bg-slate-800 p-6 rounded-lg shadow-lg">
+                <h3 class="text-xl font-bold text-cyan-400 mb-4">Frameworks & Frontend</h3>
+                <ul class="space-y-2 text-slate-400">
+                    <li>HTML & CSS, Bootstrap</li>
+                    <li>NodeJS, React</li>
+                </ul>
+            </div>
+            <!-- Tools & Platforms -->
+            <div class="bg-slate-800 p-6 rounded-lg shadow-lg">
+                <h3 class="text-xl font-bold text-cyan-400 mb-4">Tools & Platforms</h3>
+                <ul class="space-y-2 text-slate-400">
+                    <li>MySQL, Firebase</li>
+                    <li>Android Studio, Git & GitHub</li>
+                </ul>
+            </div>
+            <!-- Cybersecurity -->
+            <div class="bg-slate-800 p-6 rounded-lg shadow-lg">
+                <h3 class="text-xl font-bold text-cyan-400 mb-4">Cybersecurity</h3>
+                <ul class="space-y-2 text-slate-400">
+                    <li>Threat & Vulnerability Analysis</li>
+                    <li>Web App & API Security</li>
+                    <li>Secure Coding Practices</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Projects Section ===== -->
+    <section id="projects" class="py-20 fade-in-section">
+        <h2 class="text-3xl font-bold text-center text-white mb-12">Projects</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+            <!-- Project 1 -->
+            <div class="bg-slate-800 rounded-lg shadow-lg overflow-hidden flex flex-col">
+                <div class="p-6 flex-grow">
+                    <h3 class="text-xl font-bold text-white">AI-Powered Interview Practice Tool</h3>
+                    <p class="text-sm text-slate-500 mt-1">Apr 2025 - July 2025</p>
+                    <p class="mt-4 text-slate-400">A front-end AI tool simulating job interviews with multi-language support, real-time transcription, gaze detection, and performance feedback via the Google Gemini API.</p>
+                </div>
+                <div class="p-6 bg-slate-800/50">
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-cyan-900/50 text-cyan-300 text-xs font-semibold px-2.5 py-1 rounded-full">JavaScript</span>
+                        <span class="bg-cyan-900/50 text-cyan-300 text-xs font-semibold px-2.5 py-1 rounded-full">Tailwind CSS</span>
+                        <span class="bg-cyan-900/50 text-cyan-300 text-xs font-semibold px-2.5 py-1 rounded-full">Web Speech API</span>
+                        <span class="bg-cyan-900/50 text-cyan-300 text-xs font-semibold px-2.5 py-1 rounded-full">Gemini API</span>
+                    </div>
+                    <div class="flex space-x-4">
+                        <a href="https://bhatirishabhdevsingh.github.io/ai-interview-app/" target="_blank" class="text-cyan-400 hover:underline">Live Demo</a>
+                        <a href="https://github.com/Bhatirishabhdevsingh/ai-interview-app" target="_blank" class="text-cyan-400 hover:underline">View Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="bg-slate-800 rounded-lg shadow-lg overflow-hidden flex flex-col">
+                <div class="p-6 flex-grow">
+                    <h3 class="text-xl font-bold text-white">Password Strength Checker</h3>
+                    <p class="text-sm text-slate-500 mt-1">July 2025 - Aug 2025</p>
+                    <p class="mt-4 text-slate-400">A client-side tool for real-time password analysis. Integrates VirusTotal API to scan for risks and provides users with a detailed risk report and score.</p>
+                </div>
+                <div class="p-6 bg-slate-800/50">
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-cyan-900/50 text-cyan-300 text-xs font-semibold px-2.5 py-1 rounded-full">Python</span>
+                        <span class="bg-cyan-900/50 text-cyan-300 text-xs font-semibold px-2.5 py-1 rounded-full">Flask</span>
+                        <span class="bg-cyan-900/50 text-cyan-300 text-xs font-semibold px-2.5 py-1 rounded-full">REST API</span>
+                        <span class="bg-cyan-900/50 text-cyan-300 text-xs font-semibold px-2.5 py-1 rounded-full">JavaScript</span>
+                    </div>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-cyan-400 hover:underline">Live Demo</a>
+                        <a href="#" class="text-cyan-400 hover:underline">View Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="bg-slate-800 rounded-lg shadow-lg overflow-hidden flex flex-col">
+                <div class="p-6 flex-grow">
+                    <h3 class="text-xl font-bold text-white">Phishing Website Detection Tool</h3>
+                    <p class="text-sm text-slate-500 mt-1">Mar 2025 - Apr 2025</p>
+                    <p class="mt-4 text-slate-400">A full-stack app to classify URLs as safe, suspicious, or high-risk. Combines heuristic checks with real-time threat intelligence, using Firebase for the backend.</p>
+                </div>
+                <div class="p-6 bg-slate-800/50">
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-cyan-900/50 text-cyan-300 text-xs font-semibold px-2.5 py-1 rounded-full">Python</span>
+                        <span class="bg-cyan-900/50 text-cyan-300 text-xs font-semibold px-2.5 py-1 rounded-full">Flask</span>
+                        <span class="bg-cyan-900/50 text-cyan-300 text-xs font-semibold px-2.5 py-1 rounded-full">Firebase</span>
+                        <span class="bg-cyan-900/50 text-cyan-300 text-xs font-semibold px-2.5 py-1 rounded-full">Bootstrap</span>
+                    </div>
+                    <div class="flex space-x-4">
+                        <a href="https://bhatirishabh.pythonanywhere.com/" target="_blank" class="text-cyan-400 hover:underline">Live Demo</a>
+                        <a href="https://github.com/Bhatirishabhdevsingh/phishing-website-detection" target="_blank" class="text-cyan-400 hover:underline">View Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="bg-slate-800 rounded-lg shadow-lg overflow-hidden flex flex-col">
+                <div class="p-6 flex-grow">
+                    <h3 class="text-xl font-bold text-white">Personal Expense Tracker</h3>
+                    <p class="text-sm text-slate-500 mt-1">Jan 2025 - Mar 2025</p>
+                    <p class="mt-4 text-slate-400">A native Android app built with Java to efficiently track and manage expenses, featuring real-time alerts for low account balances.</p>
+                </div>
+                <div class="p-6 bg-slate-800/50">
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-cyan-900/50 text-cyan-300 text-xs font-semibold px-2.5 py-1 rounded-full">Java</span>
+                        <span class="bg-cyan-900/50 text-cyan-300 text-xs font-semibold px-2.5 py-1 rounded-full">Android Studio</span>
+                    </div>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-cyan-400 hover:underline">View Code</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== Qualifications Section ===== -->
+    <section id="qualifications" class="py-20 fade-in-section">
+        <h2 class="text-3xl font-bold text-center text-white mb-12">Qualifications</h2>
+        <div class="max-w-3xl mx-auto">
+            <div class="relative border-l-2 border-slate-700 space-y-12">
+                <!-- MCA -->
+                <div class="pl-8 relative">
+                    <div class="absolute -left-2.5 top-1.5 w-5 h-5 bg-cyan-500 rounded-full border-4 border-slate-900"></div>
+                    <p class="text-slate-500">August 2024 - Present</p>
+                    <h3 class="text-xl font-bold text-white mt-1">Masters of Computer Applications</h3>
+                    <p class="text-slate-400">Lovely Professional University, Punjab, India</p>
+                </div>
+                <!-- BCA -->
+                <div class="pl-8 relative">
+                    <div class="absolute -left-2.5 top-1.5 w-5 h-5 bg-cyan-500 rounded-full border-4 border-slate-900"></div>
+                    <p class="text-slate-500">Jun 2021 - Apr 2024</p>
+                    <h3 class="text-xl font-bold text-white mt-1">Bachelor of Computer Applications</h3>
+                    <p class="text-slate-400">Jai Narayan Vyash University, Jodhpur, Rajasthan</p>
+                </div>
+                <!-- Intermediate -->
+                <div class="pl-8 relative">
+                    <div class="absolute -left-2.5 top-1.5 w-5 h-5 bg-cyan-500 rounded-full border-4 border-slate-900"></div>
+                    <p class="text-slate-500">April 2020 - March 2021</p>
+                    <h3 class="text-xl font-bold text-white mt-1">Intermediate</h3>
+                    <p class="text-slate-400">Adrash Vidya Mandir, Taranagar, Rajasthan</p>
+                </div>
+                <!-- Matriculation -->
+                <div class="pl-8 relative">
+                    <div class="absolute -left-2.5 top-1.5 w-5 h-5 bg-cyan-500 rounded-full border-4 border-slate-900"></div>
+                    <p class="text-slate-500">April 2018 - March 2019</p>
+                    <h3 class="text-xl font-bold text-white mt-1">Matriculation</h3>
+                    <p class="text-slate-400">Adrash Vidya Mandir, Taranagar, Rajasthan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Credentials & Achievements Section ===== -->
+    <section id="credentials" class="py-20 fade-in-section">
+        <h2 class="text-3xl font-bold text-center text-white mb-12">Credentials & Achievements</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-slate-800 p-6 rounded-lg shadow-lg">
+                <h3 class="text-xl font-bold text-cyan-400 mb-4">Certifications</h3>
+                <ul class="space-y-3 text-slate-400 list-disc list-inside">
+                    <li>Google Cybersecurity Professional Certificate</li>
+                    <li>Full Stack Software Developer by IBM</li>
+                    <li>Data Analysis using Python by IBM</li>
+                    <li>Mastering C++ & C Language on Udemy</li>
+                </ul>
+            </div>
+            <div class="bg-slate-800 p-6 rounded-lg shadow-lg">
+                <h3 class="text-xl font-bold text-cyan-400 mb-4">Achievements</h3>
+                <ul class="space-y-3 text-slate-400 list-disc list-inside">
+                    <li>Top 20 Rank, Intra-University Hackathon (3k+ participants)</li>
+                    <li>1st Place, College Chess Championship (1k+ participants)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- ===== Contact & Footer ===== -->
+<footer id="contact" class="bg-slate-950/50">
+    <div class="container mx-auto px-6 py-12">
+        <h2 class="text-3xl font-bold text-center text-white">Get In Touch</h2>
+        <p class="mt-4 max-w-2xl mx-auto text-center text-slate-400">
+            I'm currently looking for new opportunities. Feel free to send me a message using the form below!
+        </p>
+
+        <!-- Contact Form -->
+        <div class="max-w-xl mx-auto mt-10">
+            <!--
+              IMPORTANT: REPLACE THE ACTION URL BELOW!
+              1. Copy your unique endpoint URL from your Formspree dashboard.
+              2. Paste it into the `action` attribute of the <form> tag below.
+            -->
+            <form action="https://formspree.io/f/xpwlezza" method="POST" class="space-y-6">
+                <div>
+                    <label for="name" class="block text-sm font-medium text-slate-300">Full Name</label>
+                    <input type="text" name="name" id="name" required class="mt-1 block w-full bg-slate-800 border border-slate-600 rounded-md shadow-sm py-3 px-4 text-slate-300 focus:outline-none focus:ring-cyan-500 focus:border-cyan-500">
+                </div>
+                <div>
+                    <label for="email" class="block text-sm font-medium text-slate-300">Email Address</label>
+                    <input type="email" name="email" id="email" required class="mt-1 block w-full bg-slate-800 border border-slate-600 rounded-md shadow-sm py-3 px-4 text-slate-300 focus:outline-none focus:ring-cyan-500 focus:border-cyan-500">
+                </div>
+                <div>
+                    <label for="message" class="block text-sm font-medium text-slate-300">Message</label>
+                    <textarea name="message" id="message" rows="4" required class="mt-1 block w-full bg-slate-800 border border-slate-600 rounded-md shadow-sm py-3 px-4 text-slate-300 focus:outline-none focus:ring-cyan-500 focus:border-cyan-500"></textarea>
+                </div>
+                <div>
+                    <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-cyan-600 hover:bg-cyan-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-slate-900 focus:ring-cyan-500">
+                        Send Message
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <div class="mt-12 text-center">
+            <a href="mailto:rishabsingh7728@gmail.com" class="text-lg font-semibold text-cyan-400 hover:underline">
+                rishabsingh7728@gmail.com
+            </a>
+        </div>
+        <div class="mt-6 flex justify-center space-x-6">
+            <a href="https://www.linkedin.com/in/Rishabhadevsingh/" target="_blank" class="text-slate-400 hover:text-cyan-400 transition-colors duration-300">
+                <i data-lucide="linkedin" class="w-7 h-7"></i>
+            </a>
+            <a href="https://github.com/Bhatirishabhdevsingh" target="_blank" class="text-slate-400 hover:text-cyan-400 transition-colors duration-300">
+                <i data-lucide="github" class="w-7 h-7"></i>
+            </a>
+        </div>
+        <div class="mt-12 border-t border-slate-800 pt-6">
+            <p class="text-slate-500 text-center">&copy; 2025 Rishabhadev Singh. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Custom JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
